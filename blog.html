@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog & Resources | R. Gupta Yoga</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo-area">
+        <div class="logo-mark">R</div>
+        <span class="logo-text">R. Gupta</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="schedule.html">Classes</a>
+        <a href="booking.html">Book Online</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="online.html">Online Studio</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <h1>Practice Notes & Resources</h1>
+        <p>
+          Simple, grounded tips to support your home practice, nervous system,
+          and everyday wellbeing.
+        </p>
+      </section>
+
+      <section class="blog-grid">
+        <article class="post-card">
+          <p class="post-meta">Practice · 6 min read</p>
+          <h3>5 Ways to Make Your Home Practice Feel Sacred</h3>
+          <p class="muted">
+            You don’t need a big space or fancy props. A few small rituals can
+            shift your practice from “workout” to a moment of genuine care.
+          </p>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Alignment · 4 min read</p>
+          <h3>Standing Tall: Finding Tadasana in Daily Life</h3>
+          <p class="muted">
+            Learn how to translate the grounding of mountain pose into how you
+            stand in queues, commute, or cook dinner.
+          </p>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Rest · 5 min read</p>
+          <h3>Why Restorative Yoga Isn’t “Doing Nothing”</h3>
+          <p class="muted">
+            Long‑held, supported poses can re‑train your nervous system to feel
+            safe in stillness—especially helpful for busy minds.
+          </p>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Breath · 3 min read</p>
+          <h3>A Gentle Evening Breath Practice</h3>
+          <p class="muted">
+            A short, grounding pranayama sequence to support better sleep and a
+            softer landing at the end of your day.
+          </p>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Props · 4 min read</p>
+          <h3>Everyday Items You Can Use as Props</h3>
+          <p class="muted">
+            No blocks? No problem. Here are household objects that can safely
+            stand in as yoga props.
+          </p>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Beginners · 5 min read</p>
+          <h3>What to Expect in Your First Class</h3>
+          <p class="muted">
+            A gentle guide to what we’ll actually do, what to wear, and how to
+            take care of yourself on the mat.
+          </p>
+        </article>
+      </section>
+
+      <section style="margin-top: 3rem">
+        <div class="panel">
+          <h2>Want fresh practices in your inbox?</h2>
+          <p class="muted">
+            Add a simple newsletter signup or link to your social channels here
+            so students can stay connected between classes.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="logo-mark">R</div>
+          <span class="logo-text">R. Gupta Yoga</span>
+          <p>
+            Iyengar‑inspired yoga in a warm, grounding space—online and in
+            studio.
+          </p>
+        </div>
+        <div class="footer-columns">
+          <div>
+            <h4>Studio</h4>
+            <p>South Delhi · Exact address on booking</p>
+            <p class="small">In‑person & online sessions</p>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <p>Email: hello@rguptayoga.com</p>
+            <p>Instagram: @rguptayoga</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="schedule.html">Class Schedule</a><br />
+            <a href="booking.html">Book a Class</a><br />
+            <a href="blog.html">Blog & Resources</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> R. Gupta Yoga. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <script>
+      const yearSpan = document.getElementById("year");
+      if (yearSpan) {
+        yearSpan.textContent = new Date().getFullYear();
+      }
+    </script>
+  </body>
+</html>
+
+

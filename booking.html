@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Class | R. Gupta Yoga</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo-area">
+        <div class="logo-mark">R</div>
+        <span class="logo-text">R. Gupta</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="schedule.html">Classes</a>
+        <a href="booking.html" class="active">Book Online</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="online.html">Online Studio</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <h1>Book a Class or Send a Message</h1>
+        <p>
+          Share a few details and I’ll get back to you within 24 hours with
+          confirmation and payment options.
+        </p>
+      </section>
+
+      <section class="two-column">
+        <div class="panel">
+          <h2>Booking form</h2>
+          <form>
+            <div>
+              <label for="name">Full name</label>
+              <input id="name" type="text" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input
+                id="email"
+                type="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+            <div>
+              <label for="type">What would you like to book?</label>
+              <select id="type">
+                <option>Drop‑in group class</option>
+                <option>Monthly membership</option>
+                <option>Private 1:1 session</option>
+                <option>Corporate / workplace session</option>
+                <option>Just have a question</option>
+              </select>
+            </div>
+            <div>
+              <label for="class">Preferred class or time</label>
+              <input
+                id="class"
+                type="text"
+                placeholder="e.g. Monday Alignment Essentials, evenings only"
+              />
+            </div>
+            <div>
+              <label for="message">Anything I should know?</label>
+              <textarea
+                id="message"
+                placeholder="Injuries, experience level, goals, or questions..."
+              ></textarea>
+            </div>
+            <button type="submit" class="btn primary">Send request</button>
+            <p class="small">
+              This demo form doesn’t submit anywhere yet—connect it to your
+              email service or booking tool when you’re ready.
+            </p>
+          </form>
+        </div>
+
+        <aside class="panel">
+          <h3>Contact details</h3>
+          <p class="muted">
+            Prefer sending a direct message? You can reach me here:
+          </p>
+          <p class="muted">
+            <strong>Email:</strong> hello@rguptayoga.com<br />
+            <strong>Instagram:</strong> @rguptayoga
+          </p>
+          <h3>Location</h3>
+          <p class="muted">
+            South Delhi studio, walking distance from major metro stations.
+            Exact address is shared after booking for privacy.
+          </p>
+          <h3>Private sessions</h3>
+          <p class="muted">
+            One‑to‑one and small‑group sessions are available online or at the
+            studio. Tell me a little about your needs (injury‑support, stress,
+            strength, flexibility) and I’ll suggest a plan.
+          </p>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="logo-mark">R</div>
+          <span class="logo-text">R. Gupta Yoga</span>
+          <p>
+            Iyengar‑inspired yoga in a warm, grounding space—online and in
+            studio.
+          </p>
+        </div>
+        <div class="footer-columns">
+          <div>
+            <h4>Studio</h4>
+            <p>South Delhi · Exact address on booking</p>
+            <p class="small">In‑person & online sessions</p>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <p>Email: hello@rguptayoga.com</p>
+            <p>Instagram: @rguptayoga</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="schedule.html">Class Schedule</a><br />
+            <a href="booking.html">Book a Class</a><br />
+            <a href="blog.html">Blog & Resources</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> R. Gupta Yoga. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <script>
+      const yearSpan = document.getElementById("year");
+      if (yearSpan) {
+        yearSpan.textContent = new Date().getFullYear();
+      }
+    </script>
+  </body>
+</html>
+
+

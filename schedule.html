@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Class Schedule | R. Gupta Yoga</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo-area">
+        <div class="logo-mark">R</div>
+        <span class="logo-text">R. Gupta</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="schedule.html" class="active">Classes</a>
+        <a href="booking.html">Book Online</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="online.html">Online Studio</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <h1>Weekly Class Schedule</h1>
+        <p>
+          Mix of in‑studio and live‑online options. Choose the timing, style,
+          and level that fits your body and your week.
+        </p>
+      </section>
+
+      <section class="two-column">
+        <div class="panel">
+          <h2>This week</h2>
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Time</th>
+                <th>Class</th>
+                <th>Level</th>
+                <th>Format</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Monday</td>
+                <td>6:00 – 7:15 PM</td>
+                <td>Alignment Essentials (Iyengar)</td>
+                <td><span class="badge">All Levels</span></td>
+                <td>Studio + Online</td>
+              </tr>
+              <tr>
+                <td>Tuesday</td>
+                <td>7:00 – 8:00 AM</td>
+                <td>Morning Grounding (Hatha)</td>
+                <td><span class="badge">Gentle</span></td>
+                <td>Online</td>
+              </tr>
+              <tr>
+                <td>Wednesday</td>
+                <td>6:00 – 7:15 PM</td>
+                <td>Alignment Essentials (Iyengar)</td>
+                <td><span class="badge">All Levels</span></td>
+                <td>Studio</td>
+              </tr>
+              <tr>
+                <td>Thursday</td>
+                <td>7:00 – 8:00 AM</td>
+                <td>Morning Grounding (Hatha)</td>
+                <td><span class="badge">Gentle</span></td>
+                <td>Online</td>
+              </tr>
+              <tr>
+                <td>Friday</td>
+                <td>6:30 – 7:45 PM</td>
+                <td>Strength & Stability (Vinyasa)</td>
+                <td><span class="badge">Intermediate</span></td>
+                <td>Studio</td>
+              </tr>
+              <tr>
+                <td>Sunday</td>
+                <td>5:00 – 6:15 PM</td>
+                <td>Sunday Reset (Restorative)</td>
+                <td><span class="badge">All Levels</span></td>
+                <td>Studio + Online</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="panel">
+          <h3>How to choose your class</h3>
+          <p class="muted">
+            New to yoga? Start with <strong>Morning Grounding</strong> or
+            <strong>Sunday Reset</strong> for slower pacing and extra
+            explanation. Comfortable with standing poses and basic transitions?
+            Try <strong>Alignment Essentials</strong> or
+            <strong>Strength & Stability</strong>.
+          </p>
+          <h3>Levels</h3>
+          <ul class="muted">
+            <li><strong>Gentle:</strong> Slow, supported, great for beginners.</li>
+            <li>
+              <strong>All Levels:</strong> Options given to scale up or down.
+            </li>
+            <li>
+              <strong>Intermediate:</strong> For students familiar with basic
+              poses and healthy to bear weight on wrists.
+            </li>
+          </ul>
+          <p class="muted">
+            Need help deciding? Send me a quick note with your experience and
+            any injuries.
+          </p>
+          <a href="booking.html" class="btn primary">Ask a question</a>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="logo-mark">R</div>
+          <span class="logo-text">R. Gupta Yoga</span>
+          <p>
+            Iyengar‑inspired yoga in a warm, grounding space—online and in
+            studio.
+          </p>
+        </div>
+        <div class="footer-columns">
+          <div>
+            <h4>Studio</h4>
+            <p>South Delhi · Exact address on booking</p>
+            <p class="small">In‑person & online sessions</p>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <p>Email: hello@rguptayoga.com</p>
+            <p>Instagram: @rguptayoga</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="schedule.html">Class Schedule</a><br />
+            <a href="booking.html">Book a Class</a><br />
+            <a href="blog.html">Blog & Resources</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> R. Gupta Yoga. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <script>
+      const yearSpan = document.getElementById("year");
+      if (yearSpan) {
+        yearSpan.textContent = new Date().getFullYear();
+      }
+    </script>
+  </body>
+</html>
+
+

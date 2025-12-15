@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Studio | R. Gupta Yoga</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo-area">
+        <div class="logo-mark">R</div>
+        <span class="logo-text">R. Gupta</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="schedule.html">Classes</a>
+        <a href="booking.html">Book Online</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="online.html" class="active">Online Studio</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <h1>Online Classes & Studio</h1>
+        <p>
+          Practice with me from anywhere with live Zoom classes, recorded
+          replays, and themed series you can move through at your own pace.
+        </p>
+      </section>
+
+      <section class="two-column">
+        <div class="panel">
+          <h2>Live online offerings</h2>
+          <p class="muted">
+            Join via Zoom from your living room, balcony, or wherever you can
+            roll out your mat. You’ll receive a link and simple setup
+            instructions after booking.
+          </p>
+          <ul class="muted">
+            <li>Morning Grounding (Hatha) – Tue & Thu · 7:00 – 8:00 AM</li>
+            <li>Sunday Reset (Restorative) – Sun · 5:00 – 6:15 PM</li>
+            <li>Monthly themed workshops (hips, shoulders, inversions & more)</li>
+          </ul>
+          <a href="schedule.html" class="btn secondary">View online schedule</a>
+        </div>
+
+        <aside class="panel">
+          <h3>On‑demand library (coming soon)</h3>
+          <p class="muted">
+            This is a perfect spot to link to pre‑recorded classes or a
+            third‑party platform (Gumroad, Thinkific, etc.) where students can
+            purchase and stream content.
+          </p>
+          <div class="chips">
+            <span class="chip">Short 20‑minute resets</span>
+            <span class="chip">Full 60‑minute classes</span>
+            <span class="chip">Restorative series</span>
+            <span class="chip">Beginner foundations</span>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="logo-mark">R</div>
+          <span class="logo-text">R. Gupta Yoga</span>
+          <p>
+            Iyengar‑inspired yoga in a warm, grounding space—online and in
+            studio.
+          </p>
+        </div>
+        <div class="footer-columns">
+          <div>
+            <h4>Studio</h4>
+            <p>South Delhi · Exact address on booking</p>
+            <p class="small">In‑person & online sessions</p>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <p>Email: hello@rguptayoga.com</p>
+            <p>Instagram: @rguptayoga</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="schedule.html">Class Schedule</a><br />
+            <a href="booking.html">Book a Class</a><br />
+            <a href="blog.html">Blog & Resources</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> R. Gupta Yoga. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <script>
+      const yearSpan = document.getElementById("year");
+      if (yearSpan) {
+        yearSpan.textContent = new Date().getFullYear();
+      }
+    </script>
+  </body>
+</html>
+
+

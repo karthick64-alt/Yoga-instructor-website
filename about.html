@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | R. Gupta Yoga</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo-area">
+        <div class="logo-mark">R</div>
+        <span class="logo-text">R. Gupta</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="schedule.html">Classes</a>
+        <a href="booking.html">Book Online</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="online.html">Online Studio</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <h1>About R. Gupta</h1>
+        <p>
+          I teach Iyengar‑inspired yoga with a focus on precise alignment,
+          nervous system regulation, and making practice feel deeply human.
+        </p>
+      </section>
+
+      <section class="two-column">
+        <article class="panel">
+          <h2>My story</h2>
+          <p>
+            I found yoga as a way to manage stress and chronic back pain in my
+            early twenties. Iyengar’s method of careful alignment and the use of
+            props gave me a way to feel both strong and supported in my body.
+          </p>
+          <p>
+            After years of personal practice, I completed my foundational
+            teacher training and began apprenticing with senior teachers. My
+            classes weave together structure and softness—rooted in classical
+            Iyengar principles but responsive to the realities of modern life.
+          </p>
+          <p>
+            When I’m not teaching, you’ll find me reading, experimenting in the
+            kitchen, or walking slowly with a coffee in hand.
+          </p>
+
+          <h3>Qualifications</h3>
+          <ul class="muted">
+            <li>RYT‑500, Yoga Alliance</li>
+            <li>Iyengar Yoga Teacher Training (3‑year program)</li>
+            <li>Advanced training in restorative yoga & pranayama</li>
+            <li>Trauma‑sensitive and inclusive teaching certifications</li>
+          </ul>
+        </article>
+
+        <aside class="panel">
+          <div class="about-portrait"></div>
+          <hr style="border: none; border-top: 1px solid rgba(0, 0, 0, 0.06); margin: 1.3rem 0" />
+          <h3>Teaching philosophy</h3>
+          <p class="muted">
+            Yoga should be steady, kind, and curious. My aim is to help you
+            build a long‑term, sustainable relationship with your practice.
+          </p>
+          <div class="chips" style="margin-bottom: 1.1rem">
+            <span class="chip">Alignment‑based</span>
+            <span class="chip">Props‑friendly</span>
+            <span class="chip">Beginner‑welcoming</span>
+            <span class="chip">Body‑neutral</span>
+          </div>
+          <p class="muted">
+            I give clear options for different bodies, injuries, and energy
+            levels. You’ll always be encouraged to listen inwards and move at
+            your own pace.
+          </p>
+          <hr style="border: none; border-top: 1px solid rgba(0, 0, 0, 0.08)" />
+          <p class="muted">
+            Curious about whether my classes are a fit? I’m happy to answer your
+            questions.
+          </p>
+          <a href="booking.html" class="btn primary" style="margin-top: 0.4rem"
+            >Book a discovery call</a
+          >
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="logo-mark">R</div>
+          <span class="logo-text">R. Gupta Yoga</span>
+          <p>
+            Iyengar‑inspired yoga in a warm, grounding space—online and in
+            studio.
+          </p>
+        </div>
+        <div class="footer-columns">
+          <div>
+            <h4>Studio</h4>
+            <p>South Delhi · Exact address on booking</p>
+            <p class="small">In‑person & online sessions</p>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <p>Email: hello@rguptayoga.com</p>
+            <p>Instagram: @rguptayoga</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="schedule.html">Class Schedule</a><br />
+            <a href="booking.html">Book a Class</a><br />
+            <a href="blog.html">Blog & Resources</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> R. Gupta Yoga. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <script>
+      const yearSpan = document.getElementById("year");
+      if (yearSpan) {
+        yearSpan.textContent = new Date().getFullYear();
+      }
+    </script>
+  </body>
+</html>
+
+

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Testimonials | R. Gupta Yoga</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo-area">
+        <div class="logo-mark">R</div>
+        <span class="logo-text">R. Gupta</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="schedule.html">Classes</a>
+        <a href="booking.html">Book Online</a>
+        <a href="testimonials.html" class="active">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="online.html">Online Studio</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <h1>Student Stories</h1>
+        <p>
+          Real words from the people who roll out their mats with me every
+          week—online and in person.
+        </p>
+      </section>
+
+      <section class="testimonial-list">
+        <article class="testimonial-item">
+          <p>
+            “I came to yoga with constant neck and shoulder pain from desk work.
+            Within a few months of regular classes, my pain reduced
+            dramatically. Richa notices the smallest details and gives
+            adjustments that actually make sense.”
+          </p>
+          <p class="name">Ayesha</p>
+          <p class="details">Practicing since 2022 · Alignment Essentials</p>
+        </article>
+        <article class="testimonial-item">
+          <p>
+            “As a complete beginner, I was nervous I wouldn’t be flexible
+            enough. The use of props and options in class makes everything feel
+            accessible. I leave feeling calmer and more present in my day.”
+          </p>
+          <p class="name">Rahul</p>
+          <p class="details">Beginner · Morning Grounding</p>
+        </article>
+        <article class="testimonial-item">
+          <p>
+            “The Sunday Restorative class has become my weekly ritual. It’s the
+            only time I truly switch off. My sleep has improved so much since I
+            started coming regularly.”
+          </p>
+          <p class="name">Meera</p>
+          <p class="details">Parent & entrepreneur · Sunday Reset</p>
+        </article>
+        <article class="testimonial-item">
+          <p>
+            “We invited Richa to teach a monthly session for our remote team.
+            The feedback has been incredible—people feel less stiff, more
+            energised, and it’s been a lovely way to connect.”
+          </p>
+          <p class="name">Karan</p>
+          <p class="details">People & Culture lead · Corporate sessions</p>
+        </article>
+      </section>
+
+      <section style="margin-top: 3rem">
+        <div class="panel">
+          <h2>Want to share your experience?</h2>
+          <p class="muted">
+            If you’d like to leave a testimonial or feedback, send me a short
+            note through the booking page. Your words help others decide if this
+            space is right for them.
+          </p>
+          <a href="booking.html" class="btn secondary">Share your story</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="logo-mark">R</div>
+          <span class="logo-text">R. Gupta Yoga</span>
+          <p>
+            Iyengar‑inspired yoga in a warm, grounding space—online and in
+            studio.
+          </p>
+        </div>
+        <div class="footer-columns">
+          <div>
+            <h4>Studio</h4>
+            <p>South Delhi · Exact address on booking</p>
+            <p class="small">In‑person & online sessions</p>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <p>Email: hello@rguptayoga.com</p>
+            <p>Instagram: @rguptayoga</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="schedule.html">Class Schedule</a><br />
+            <a href="booking.html">Book a Class</a><br />
+            <a href="blog.html">Blog & Resources</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> R. Gupta Yoga. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <script>
+      const yearSpan = document.getElementById("year");
+      if (yearSpan) {
+        yearSpan.textContent = new Date().getFullYear();
+      }
+    </script>
+  </body>
+</html>
+
+
